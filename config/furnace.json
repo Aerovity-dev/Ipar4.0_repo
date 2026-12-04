@@ -1,0 +1,8 @@
+{
+  "recipes": [
+    { "input": "core:copper_ore", "output": "core:copper_ingot", "count": 1, "ticks": 200 },
+    { "input": "core:iron_ore", "output": "core:iron_ingot", "count": 1, "ticks": 200 },
+    { "input": "core:gold_ore", "output": "core:gold_ingot", "count": 1, "ticks": 200 }
+  ],
+  "fuels": { "core:coal": 1600 }
+}
